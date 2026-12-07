@@ -46,8 +46,8 @@ I’m **Kishore Barman**, a BCA student at **Inspiria Knowledge Campus** and a *
   <a href="https://github.com/Kishorebca-1/Ai_Chat_History_Manager">
     <img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=Kishorebca-1&repo=Ai_Chat_History_Manager&theme=tokyonight" alt="AI Chat History Manager project card" />
   </a>
-  <a href="https://github.com/Kishorebca-1/Medband_X1">
-    <img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=Kishorebca-1&repo=Medband_X1&theme=tokyonight" alt="MedBand X1 project card" />
+  <a href="https://github.com/Kishorebca-1/medband-dashboard">
+    <img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=Kishorebca-1&repo=medband-dashboard&theme=tokyonight" alt="MedBand dashboard project card" />
   </a>
 </p>
 
@@ -78,3 +78,4 @@ I’m **Kishore Barman**, a BCA student at **Inspiria Knowledge Campus** and a *
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:0B1020&height=100&section=footer" alt="" />
 </p>
+
