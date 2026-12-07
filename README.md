@@ -76,10 +76,17 @@ I’m **Kishore Barman**, a BCA student at **Inspiria Knowledge Campus** and a *
   </a>
 </p>
 
+### ⚡ Contribution streak
+
 <p align="center">
-  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Kishorebca-1&theme=github_dark" alt="Kishore's contribution summary" />
+  <img width="70%" src="https://streak-stats.demolab.com?user=Kishorebca-1&hide_border=true&background=071C1B&ring=FBBF24&fire=FBBF24&currStreakLabel=2DD4BF&sideLabels=C8E6DF&currStreakNum=F0FDF4&sideNums=F0FDF4&dates=8CA9A2&stroke=115E59" alt="Kishore's GitHub contribution streak" />
 </p>
 
+### 🗓️ Contribution overview
+
+<p align="center">
+  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Kishorebca-1&theme=github_dark" alt="Kishore's contribution overview" />
+</p>
 ## 🤝 06 / CONNECT
 
 <p align="center">
@@ -89,3 +96,4 @@ I’m **Kishore Barman**, a BCA student at **Inspiria Knowledge Campus** and a *
 </p>
 
 <p align="center"><i>Curiosity in. Useful things out.</i></p>
+
