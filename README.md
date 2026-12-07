@@ -1,81 +1,91 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,45:312E81,100:7C3AED&height=210&section=header&text=Kishore%20Barman&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20Developer%20Intern%20%7C%20BCA%20Student&descAlignY=59&descSize=17" alt="Kishore Barman profile banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:052E2B,50:0F766E,100:84CC16&height=220&section=header&text=Kishore%20Barman&fontSize=48&fontColor=F0FDF4&animation=fadeIn&fontAlignY=36&desc=BUILD%20WITH%20PURPOSE%20%E2%80%A2%20LEARN%20IN%20PUBLIC&descAlignY=59&descSize=16" alt="Kishore Barman profile banner" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=18&pause=1100&color=A78BFA&center=true&vCenter=true&width=560&lines=Building+useful+web+experiences;Learning+by+shipping+real+projects;Frontend+%7C+Backend+%7C+AI-assisted+development" alt="Animated introduction" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=18&pause=1200&color=5EEAD4&center=true&vCenter=true&width=560&lines=Full+Stack+Developer+Intern;BCA+Student+at+Inspiria+Knowledge+Campus;Building+thoughtful+web+experiences" alt="Animated introduction" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/Kishorebca-1"><img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/kishore-barman-dev"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:kishore.barman.dev@gmail.com"><img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://kishoreforge.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-16A34A?style=for-the-badge&logo=firefox&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://github.com/Kishorebca-1"><img src="https://img.shields.io/badge/GitHub-052E2B?style=for-the-badge&logo=github&logoColor=F0FDF4" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/kishore-barman-dev"><img src="https://img.shields.io/badge/LinkedIn-0F766E?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:kishore.barman.dev@gmail.com"><img src="https://img.shields.io/badge/Email-B45309?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://kishoreforge.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-65A30D?style=for-the-badge&logo=firefox&logoColor=white" alt="Portfolio" /></a>
 </p>
 
 ---
 
-### 👋 A little about me
+## 🧭 01 / PROFILE
 
-I’m **Kishore Barman**, a BCA student at **Inspiria Knowledge Campus** and a **Full Stack Developer Intern** at Inspiria Education Services in West Bengal, India. I enjoy turning practical problems into useful web experiences and learning by building.
+I’m **Kishore Barman**, a BCA student at **Inspiria Knowledge Campus** and a **Full Stack Developer Intern** at Inspiria Education Services in West Bengal, India. I like turning real needs into useful digital experiences and learning by building.
 
-- 💼 Contributing to a wellness application with check-ins, journaling, and habit tracking.
-- 🧠 Interested in full stack development, APIs, databases, and AI-assisted development.
-- 🌱 Growing my skills through coursework, team projects, and hands-on experiments.
+- 💼 Working on a wellness application with check-ins, journaling, and habit tracking.
+- 🧠 Exploring full stack development, APIs, databases, and AI-assisted development.
+- 🌱 Building practical skills through coursework, team projects, and hands-on work.
 
-### ⚡ My toolkit
+## 🧰 02 / TOOLKIT
 
 <p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express-111111?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/HTML5-065F46?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-0F766E?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-FACC15?style=for-the-badge&logo=javascript&logoColor=111827" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/React-134E4A?style=for-the-badge&logo=react&logoColor=5EEAD4" alt="React" />
+  <img src="https://img.shields.io/badge/Node.js-15803D?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express-1F2937?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
+  <img src="https://img.shields.io/badge/PostgreSQL-0F766E?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MySQL-0369A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Python-1D4ED8?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/C-1E40AF?style=for-the-badge&logo=c&logoColor=white" alt="C" />
+  <img src="https://img.shields.io/badge/Java-B45309?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Docker-1D4ED8?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
 </p>
 
-### 🚀 Selected projects
+## ✨ 03 / PROJECTS
 
 <p align="center">
   <a href="https://github.com/Kishorebca-1/Ai_Chat_History_Manager">
-    <img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=Kishorebca-1&repo=Ai_Chat_History_Manager&theme=tokyonight" alt="AI Chat History Manager project card" />
+    <img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=Kishorebca-1&repo=Ai_Chat_History_Manager&bg_color=071C1B&title_color=2DD4BF&icon_color=FBBF24&text_color=C8E6DF&border_color=115E59" alt="AI Chat History Manager project card" />
   </a>
   <a href="https://github.com/Kishorebca-1/medband-dashboard">
-    <img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=Kishorebca-1&repo=medband-dashboard&theme=tokyonight" alt="MedBand dashboard project card" />
+    <img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=Kishorebca-1&repo=medband-dashboard&bg_color=071C1B&title_color=2DD4BF&icon_color=FBBF24&text_color=C8E6DF&border_color=115E59" alt="MedBand dashboard project card" />
   </a>
 </p>
 
 <p align="center">
+  <a href="https://github.com/Kishorebca-1/MedZyra-Frontend"><strong>MedZyra Frontend</strong></a> · Healthcare frontend project<br />
   <a href="https://github.com/Kishorebca-1/React-Portfolio"><strong>React Portfolio</strong></a> · Responsive portfolio built with React and Vite<br />
-  <a href="https://kishoreforge.netlify.app/"><strong>Personal Portfolio</strong></a> · HTML, CSS, and JavaScript portfolio with a live site
+  <a href="https://kishoreforge.netlify.app/"><strong>Personal Portfolio</strong></a> · Live portfolio built with HTML, CSS, and JavaScript
 </p>
 
-### 📈 GitHub snapshot
+## 🌱 04 / CURRENT FOCUS
+
+| Area | What I’m working on |
+|---|---|
+| 🎓 BCA studies | Strengthening my foundation in software development and computer applications |
+| 💚 Wellness product | Building useful check-ins, journaling, and habit-tracking experiences |
+| 🧩 Full stack | Practicing frontend development, APIs, and database-backed features |
+
+## 📊 05 / GITHUB ACTIVITY
 
 <p align="center">
   <a href="https://github.com/Kishorebca-1">
-    <img width="49%" src="https://github-stats-extended.vercel.app/api?username=Kishorebca-1&show_icons=true&theme=tokyonight&hide_border=true" alt="Kishore's GitHub statistics" />
+    <img width="49%" src="https://github-stats-extended.vercel.app/api?username=Kishorebca-1&show_icons=true&bg_color=071C1B&title_color=2DD4BF&icon_color=FBBF24&text_color=C8E6DF&border_color=115E59" alt="Kishore's GitHub statistics" />
   </a>
   <a href="https://github.com/Kishorebca-1">
-    <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs?username=Kishorebca-1&layout=compact&theme=tokyonight&hide_border=true" alt="Kishore's most used languages" />
+    <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs?username=Kishorebca-1&layout=compact&bg_color=071C1B&title_color=2DD4BF&text_color=C8E6DF&border_color=115E59" alt="Kishore's most used languages" />
   </a>
 </p>
 
 <p align="center">
-  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Kishorebca-1&theme=tokyonight" alt="Kishore's contribution summary" />
+  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Kishorebca-1&theme=github_dark" alt="Kishore's contribution summary" />
 </p>
+
+## 🤝 06 / CONNECT
 
 <p align="center">
-  <i>Curious mind. Practical projects. Always learning.</i>
+  <a href="https://www.linkedin.com/in/kishore-barman-dev">Let’s connect on LinkedIn</a> ·
+  <a href="mailto:kishore.barman.dev@gmail.com">Send me an email</a> ·
+  <a href="https://github.com/Kishorebca-1">Explore my repositories</a>
 </p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:0B1020&height=100&section=footer" alt="" />
-</p>
-
+<p align="center"><i>Curiosity in. Useful things out.</i></p>
