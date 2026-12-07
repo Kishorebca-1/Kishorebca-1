@@ -42,20 +42,44 @@ I’m **Kishore Barman**, a BCA student at **Inspiria Knowledge Campus** and a *
 
 ## ✨ 03 / PROJECTS
 
-<p align="center">
-  <a href="https://github.com/Kishorebca-1/Ai_Chat_History_Manager">
-    <img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=Kishorebca-1&repo=Ai_Chat_History_Manager&bg_color=071C1B&title_color=2DD4BF&icon_color=FBBF24&text_color=C8E6DF&border_color=115E59" alt="AI Chat History Manager project card" />
-  </a>
-  <a href="https://github.com/Kishorebca-1/medband-dashboard">
-    <img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=Kishorebca-1&repo=medband-dashboard&bg_color=071C1B&title_color=2DD4BF&icon_color=FBBF24&text_color=C8E6DF&border_color=115E59" alt="MedBand dashboard project card" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Kishorebca-1/MedZyra-Frontend"><strong>MedZyra Frontend</strong></a> · Healthcare frontend project<br />
-  <a href="https://github.com/Kishorebca-1/React-Portfolio"><strong>React Portfolio</strong></a> · Responsive portfolio built with React and Vite<br />
-  <a href="https://kishoreforge.netlify.app/"><strong>Personal Portfolio</strong></a> · Live portfolio built with HTML, CSS, and JavaScript
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>💬 <a href="https://github.com/Kishorebca-1/Ai_Chat_History_Manager">AI Chat History Manager</a></h3>
+      <p>A C-based chat manager using stacks and linked lists, with conversation storage and undo/redo functionality.</p>
+      <p><img src="https://img.shields.io/badge/C-1E40AF?style=flat-square&logo=c&logoColor=white" alt="C" /> <img src="https://img.shields.io/badge/Data_Structures-0F766E?style=flat-square&logo=code&logoColor=white" alt="Data structures" /></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🩺 <a href="https://github.com/Kishorebca-1/medband-dashboard">MedBand Dashboard</a></h3>
+      <p>A healthcare dashboard concept for viewing simulated sensor readings and monitoring information.</p>
+      <p><img src="https://img.shields.io/badge/JavaScript-FACC15?style=flat-square&logo=javascript&logoColor=111827" alt="JavaScript" /> <img src="https://img.shields.io/badge/Healthcare-065F46?style=flat-square&logoColor=white" alt="Healthcare" /></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏥 <a href="https://github.com/Kishorebca-1/MedZyra-Frontend">MedZyra</a></h3>
+      <p>A patient and doctor web app built with React, Express, and Supabase.</p>
+      <p><img src="https://img.shields.io/badge/React-134E4A?style=flat-square&logo=react&logoColor=5EEAD4" alt="React" /> <img src="https://img.shields.io/badge/Express-1F2937?style=flat-square&logo=express&logoColor=white" alt="Express" /> <img src="https://img.shields.io/badge/Supabase-15803D?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" /></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🖥️ <a href="https://github.com/Kishorebca-1/React-Portfolio">React Portfolio</a></h3>
+      <p>A responsive, multi-page portfolio built with React, Vite, and React Router.</p>
+      <p><img src="https://img.shields.io/badge/React-134E4A?style=flat-square&logo=react&logoColor=5EEAD4" alt="React" /> <img src="https://img.shields.io/badge/Vite-7C3AED?style=flat-square&logo=vite&logoColor=white" alt="Vite" /></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌐 <a href="https://github.com/Kishorebca-1/Personal_Portfolio">Personal Portfolio</a></h3>
+      <p>A responsive HTML, CSS, and JavaScript portfolio. <a href="https://kishoreforge.netlify.app/">Open the live site →</a></p>
+      <p><img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-0F766E?style=flat-square&logo=css3&logoColor=white" alt="CSS3" /> <img src="https://img.shields.io/badge/JavaScript-FACC15?style=flat-square&logo=javascript&logoColor=111827" alt="JavaScript" /></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📐 <a href="https://github.com/Kishorebca-1/shape-calculator-java">Shape Calculator</a></h3>
+      <p>A Java application for calculating areas and perimeters of geometric shapes.</p>
+      <p><img src="https://img.shields.io/badge/Java-B45309?style=flat-square&logo=openjdk&logoColor=white" alt="Java" /></p>
+    </td>
+  </tr>
+</table>
 
 ## 🌱 04 / CURRENT FOCUS
 
@@ -96,4 +120,6 @@ I’m **Kishore Barman**, a BCA student at **Inspiria Knowledge Campus** and a *
 </p>
 
 <p align="center"><i>Curiosity in. Useful things out.</i></p>
+
+
 
