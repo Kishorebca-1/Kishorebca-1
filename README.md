@@ -58,8 +58,6 @@
 
 ### 📊 GitHub statistics
 
-### 📊 GitHub statistics
-
 <p align="center">
   <a href="https://github.com/Kishorebca-1">
     <img
