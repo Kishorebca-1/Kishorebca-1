@@ -58,15 +58,35 @@
 
 ### 📊 GitHub statistics
 
+### 📊 GitHub statistics
+
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Kishorebca-1&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Kishore's GitHub statistics" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kishorebca-1&layout=compact&theme=tokyonight&hide_border=true" alt="Kishore's most used languages" />
+  <a href="https://github.com/Kishorebca-1">
+    <img
+      width="49%"
+      src="https://github-stats-extended.vercel.app/api?username=Kishorebca-1&show_icons=true&theme=tokyonight&hide_border=true"
+      alt="Kishore's GitHub statistics"
+    />
+  </a>
+  <a href="https://github.com/Kishorebca-1">
+    <img
+      width="49%"
+      src="https://github-stats-extended.vercel.app/api/top-langs?username=Kishorebca-1&layout=compact&theme=tokyonight&hide_border=true"
+      alt="Kishore's most used languages"
+    />
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kishorebca-1&theme=tokyo-night&hide_border=true&area=true" alt="Kishore's GitHub contribution graph" />
+  <img
+    width="98%"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Kishorebca-1&theme=tokyonight"
+    alt="Kishore's contribution summary"
+  />
 </p>
 
 <p align="center">
-  <i>Learning by building, one project at a time.</i>
+  <a href="https://github.com/Kishorebca-1">
+    View my GitHub profile and contribution calendar →
+  </a>
 </p>
