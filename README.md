@@ -10,7 +10,7 @@
   <a href="https://github.com/Kishorebca-1"><img src="https://img.shields.io/badge/GitHub-052E2B?style=for-the-badge&logo=github&logoColor=F0FDF4" alt="GitHub" /></a>
   <a href="https://www.linkedin.com/in/kishore-barman-dev"><img src="https://img.shields.io/badge/LinkedIn-0F766E?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:kishore.barman.dev@gmail.com"><img src="https://img.shields.io/badge/Email-B45309?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://kb2007portfolio.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-65A30D?style=for-the-badge&logo=firefox&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://react-portfolio-three-pied.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-65A30D?style=for-the-badge&logo=firefox&logoColor=white" alt="Portfolio" /></a>
 </p>
 
 ---
@@ -74,12 +74,20 @@ I’m **Kishore Barman**, a BCA student at **Inspiria Knowledge Campus** and a *
   <tr>
     <td width="50%" valign="top">
       <h3>🌐 <a href="https://github.com/Kishorebca-1/Personal_Portfolio">Personal Portfolio</a></h3>
-      <p>A responsive HTML, CSS, and JavaScript portfolio. <a href="https://kb2007portfolio.netlify.app/">Open the live site →</a></p>
+      <p>A responsive HTML, CSS, and JavaScript portfolio.</p>
+      <p>
+        <a href="https://kb2007portfolio.netlify.app/"><img src="https://img.shields.io/badge/Live_Site-Visit-65A30D?style=for-the-badge&logo=netlify&logoColor=white" alt="Visit Personal Portfolio live site" /></a>
+        <a href="https://github.com/Kishorebca-1/Personal_Portfolio"><img src="https://img.shields.io/badge/Source_Code-GitHub-052E2B?style=for-the-badge&logo=github&logoColor=white" alt="Personal Portfolio source code" /></a>
+      </p>
       <p><img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-0F766E?style=flat-square&logo=css3&logoColor=white" alt="CSS3" /> <img src="https://img.shields.io/badge/JavaScript-FACC15?style=flat-square&logo=javascript&logoColor=111827" alt="JavaScript" /></p>
     </td>
     <td width="50%" valign="top">
   <h3>🌱 <a href="https://github.com/Inspiria-InSeed/INGuide-Wellness-App">INGuide Wellness App</a></h3>
   <p>A student wellness app with mood tracking, journaling, guided activities, reminders, and AI-supported guidance.</p>
+  <p>
+    <a href="https://wellness-client-pcah.onrender.com/"><img src="https://img.shields.io/badge/Live_Site-Open-65A30D?style=for-the-badge&logo=render&logoColor=white" alt="Open INGuide Wellness App" /></a>
+    <a href="https://github.com/Inspiria-InSeed/INGuide-Wellness-App"><img src="https://img.shields.io/badge/Source_Code-GitHub-052E2B?style=for-the-badge&logo=github&logoColor=white" alt="INGuide Wellness App source code" /></a>
+  </p>
   <p>
     <img src="https://img.shields.io/badge/Node.js-15803D?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
     <img src="https://img.shields.io/badge/Express-1F2937?style=flat-square&logo=express&logoColor=white" alt="Express" />
@@ -119,17 +127,19 @@ I’m **Kishore Barman**, a BCA student at **Inspiria Knowledge Campus** and a *
 <p align="center">
   <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Kishorebca-1&theme=github_dark" alt="Kishore's contribution overview" />
 </p>
-## 🤝 06 / CONNECT
+
+<h2 align="center">🤝 06 / LET’S CONNECT</h2>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/kishore-barman-dev">Let’s connect on LinkedIn</a> ·
-  <a href="mailto:kishore.barman.dev@gmail.com">Send me an email</a> ·
-  <a href="https://github.com/Kishorebca-1">Explore my repositories</a>
+  Have a question, an idea, or a project in mind? I’d be happy to hear from you.
 </p>
 
-<p align="center"><i>Curiosity in. Useful things out.</i></p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/kishore-barman-dev"><img src="https://img.shields.io/badge/LinkedIn-Connect-0F766E?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+  <a href="mailto:kishore.barman.dev@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hello-B45309?style=for-the-badge&logo=gmail&logoColor=white" alt="Send me an email" /></a>
+  <a href="https://github.com/Kishorebca-1"><img src="https://img.shields.io/badge/GitHub-Explore_Projects-052E2B?style=for-the-badge&logo=github&logoColor=white" alt="Explore my GitHub projects" /></a>
+</p>
 
-
-
+<p align="center"><i>Thanks for stopping by. Keep building with purpose.</i></p>
 
 
