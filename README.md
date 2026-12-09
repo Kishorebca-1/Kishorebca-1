@@ -74,13 +74,12 @@ I’m **Kishore Barman**, a BCA student at **Inspiria Knowledge Campus** and a *
   <tr>
     <td width="50%" valign="top">
       <h3>🌐 <a href="https://github.com/Kishorebca-1/Personal_Portfolio">Personal Portfolio</a></h3>
-      <p>A responsive HTML, CSS, and JavaScript portfolio. <a href="https://kb2007portfolio.netlify.app/">Open live portfolio →</a> · <a href="https://github.com/Kishorebca-1/Personal_Portfolio">Source code</a></p>
+      <p>A responsive HTML, CSS, and JavaScript portfolio. <a href="https://kb2007portfolio.netlify.app/">Open the live site →</a></p>
       <p><img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-0F766E?style=flat-square&logo=css3&logoColor=white" alt="CSS3" /> <img src="https://img.shields.io/badge/JavaScript-FACC15?style=flat-square&logo=javascript&logoColor=111827" alt="JavaScript" /></p>
     </td>
     <td width="50%" valign="top">
       <h3>📐 <a href="https://github.com/Kishorebca-1/shape-calculator-java">Shape Calculator</a></h3>
       <p>A Java application for calculating areas and perimeters of geometric shapes.</p>
-      <p><a href="https://github.com/Kishorebca-1/shape-calculator-java">View source code →</a> · Java application</p>
       <p><img src="https://img.shields.io/badge/Java-B45309?style=flat-square&logo=openjdk&logoColor=white" alt="Java" /></p>
     </td>
   </tr>
