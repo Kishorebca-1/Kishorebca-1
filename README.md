@@ -70,15 +70,18 @@ I’m **Kishore Barman**, a BCA student at **Inspiria Knowledge Campus** and a *
   <tr>
     <td width="50%" valign="top">
       <h3>🌐 <a href="https://github.com/Kishorebca-1/Personal_Portfolio">Personal Portfolio</a></h3>
-      <p>A responsive HTML, CSS, and JavaScript portfolio. <a href="https://kishoreforge.netlify.app/">Open the live site →</a></p>
+      <p>A responsive HTML, CSS, and JavaScript portfolio. <a href="https://kb2007portfolio.netlify.app/">Open the live site →</a></p>
       <p><img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-0F766E?style=flat-square&logo=css3&logoColor=white" alt="CSS3" /> <img src="https://img.shields.io/badge/JavaScript-FACC15?style=flat-square&logo=javascript&logoColor=111827" alt="JavaScript" /></p>
     </td>
     <td width="50%" valign="top">
-      <h3>📐 <a href="https://github.com/Kishorebca-1/shape-calculator-java">Shape Calculator</a></h3>
-      <p>A Java application for calculating areas and perimeters of geometric shapes.</p>
-      <p><img src="https://img.shields.io/badge/Java-B45309?style=flat-square&logo=openjdk&logoColor=white" alt="Java" /></p>
-    </td>
-  </tr>
+    <h3>🌱 <a href="https://github.com/Inspiria-InSeed/INGuide-Wellness-App">INGuide Wellness App</a></h3>
+    <p>A student wellness app with mood tracking, journaling, guided activities, reminders, and AI-supported guidance.</p>
+    <p>
+      <img src="https://img.shields.io/badge/Node.js-15803D?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+      <img src="https://img.shields.io/badge/Express-1F2937?style=flat-square&logo=express&logoColor=white" alt="Express" />
+      <img src="https://img.shields.io/badge/PostgreSQL-0F766E?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+    </p>
+  </td>
 </table>
 
 ## 🌱 04 / CURRENT FOCUS
