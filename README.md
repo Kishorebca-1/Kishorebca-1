@@ -47,13 +47,13 @@ I’m **Kishore Barman**, a BCA student at **Inspiria Knowledge Campus** and a *
     <td width="50%" valign="top">
       <h3>💬 <a href="https://github.com/Kishorebca-1/Ai_Chat_History_Manager">AI Chat History Manager</a></h3>
       <p>A C-based chat manager using stacks and linked lists, with conversation storage and undo/redo functionality.</p>
-      <p><a href="https://github.com/Kishorebca-1/Ai_Chat_History_Manager">View source code →</a> · C console application</p>
+      <p><a href="https://github.com/Kishorebca-1/Ai_Chat_History_Manager"><img src="https://img.shields.io/badge/SOURCE%20CODE-GITHUB-052E2B?style=for-the-badge&labelColor=4B5563&logo=github&logoColor=white" alt="AI Chat History Manager source code" /></a></p>
       <p><img src="https://img.shields.io/badge/C-1E40AF?style=flat-square&logo=c&logoColor=white" alt="C" /> <img src="https://img.shields.io/badge/Data_Structures-0F766E?style=flat-square&logo=code&logoColor=white" alt="Data structures" /></p>
     </td>
     <td width="50%" valign="top">
       <h3>🩺 <a href="https://github.com/Kishorebca-1/medband-dashboard">MedBand Dashboard</a></h3>
       <p>A healthcare dashboard concept for viewing simulated sensor readings and monitoring information.</p>
-      <p><a href="https://medband-dashboard.vercel.app">Open live dashboard →</a> · <a href="https://github.com/Kishorebca-1/medband-dashboard">Source code</a></p>
+      <p><a href="https://medband-dashboard.vercel.app"><img src="https://img.shields.io/badge/LIVE%20SITE-VISIT-65A30D?style=for-the-badge&labelColor=4B5563&logo=googlechrome&logoColor=white" alt="Open MedBand live site" /></a> <a href="https://github.com/Kishorebca-1/medband-dashboard"><img src="https://img.shields.io/badge/SOURCE%20CODE-GITHUB-052E2B?style=for-the-badge&labelColor=4B5563&logo=github&logoColor=white" alt="MedBand source code" /></a></p>
       <p><img src="https://img.shields.io/badge/JavaScript-FACC15?style=flat-square&logo=javascript&logoColor=111827" alt="JavaScript" /> <img src="https://img.shields.io/badge/Healthcare-065F46?style=flat-square&logoColor=white" alt="Healthcare" /></p>
     </td>
   </tr>
@@ -61,13 +61,13 @@ I’m **Kishore Barman**, a BCA student at **Inspiria Knowledge Campus** and a *
     <td width="50%" valign="top">
       <h3>🏥 <a href="https://github.com/Kishorebca-1/MedZyra-Frontend">MedZyra</a></h3>
       <p>A patient and doctor web app built with React, Express, and Supabase.</p>
-      <p><a href="https://medzyra-frontend.onrender.com">Open live app →</a> · <a href="https://github.com/Kishorebca-1/MedZyra-Frontend">Source code</a></p>
+      <p><a href="https://medzyra-frontend.onrender.com"><img src="https://img.shields.io/badge/LIVE%20SITE-VISIT-65A30D?style=for-the-badge&labelColor=4B5563&logo=googlechrome&logoColor=white" alt="Open MedZyra live site" /></a> <a href="https://github.com/Kishorebca-1/MedZyra-Frontend"><img src="https://img.shields.io/badge/SOURCE%20CODE-GITHUB-052E2B?style=for-the-badge&labelColor=4B5563&logo=github&logoColor=white" alt="MedZyra source code" /></a></p>
       <p><img src="https://img.shields.io/badge/React-134E4A?style=flat-square&logo=react&logoColor=5EEAD4" alt="React" /> <img src="https://img.shields.io/badge/Express-1F2937?style=flat-square&logo=express&logoColor=white" alt="Express" /> <img src="https://img.shields.io/badge/Supabase-15803D?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" /></p>
     </td>
     <td width="50%" valign="top">
       <h3>🖥️ <a href="https://github.com/Kishorebca-1/React-Portfolio">React Portfolio</a></h3>
       <p>A responsive, multi-page portfolio built with React, Vite, and React Router.</p>
-      <p><a href="https://react-portfolio-three-pied.vercel.app">Open live portfolio →</a> · <a href="https://github.com/Kishorebca-1/React-Portfolio">Source code</a></p>
+      <p><a href="https://react-portfolio-three-pied.vercel.app/"><img src="https://img.shields.io/badge/LIVE%20SITE-VISIT-65A30D?style=for-the-badge&labelColor=4B5563&logo=googlechrome&logoColor=white" alt="Open React Portfolio live site" /></a> <a href="https://github.com/Kishorebca-1/React-Portfolio"><img src="https://img.shields.io/badge/SOURCE%20CODE-GITHUB-052E2B?style=for-the-badge&labelColor=4B5563&logo=github&logoColor=white" alt="React Portfolio source code" /></a></p>
       <p><img src="https://img.shields.io/badge/React-134E4A?style=flat-square&logo=react&logoColor=5EEAD4" alt="React" /> <img src="https://img.shields.io/badge/Vite-7C3AED?style=flat-square&logo=vite&logoColor=white" alt="Vite" /></p>
     </td>
   </tr>
@@ -76,8 +76,8 @@ I’m **Kishore Barman**, a BCA student at **Inspiria Knowledge Campus** and a *
       <h3>🌐 <a href="https://github.com/Kishorebca-1/Personal_Portfolio">Personal Portfolio</a></h3>
       <p>A responsive HTML, CSS, and JavaScript portfolio.</p>
       <p>
-        <a href="https://kb2007portfolio.netlify.app/"><img src="https://img.shields.io/badge/Live_Site-Visit-65A30D?style=for-the-badge&logo=netlify&logoColor=white" alt="Visit Personal Portfolio live site" /></a>
-        <a href="https://github.com/Kishorebca-1/Personal_Portfolio"><img src="https://img.shields.io/badge/Source_Code-GitHub-052E2B?style=for-the-badge&logo=github&logoColor=white" alt="Personal Portfolio source code" /></a>
+        <a href="https://kb2007portfolio.netlify.app/"><img src="https://img.shields.io/badge/LIVE%20SITE-VISIT-65A30D?style=for-the-badge&labelColor=4B5563&logo=googlechrome&logoColor=white" alt="Open Personal Portfolio live site" /></a>
+        <a href="https://github.com/Kishorebca-1/Personal_Portfolio"><img src="https://img.shields.io/badge/SOURCE%20CODE-GITHUB-052E2B?style=for-the-badge&labelColor=4B5563&logo=github&logoColor=white" alt="Personal Portfolio source code" /></a>
       </p>
       <p><img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-0F766E?style=flat-square&logo=css3&logoColor=white" alt="CSS3" /> <img src="https://img.shields.io/badge/JavaScript-FACC15?style=flat-square&logo=javascript&logoColor=111827" alt="JavaScript" /></p>
     </td>
@@ -85,8 +85,8 @@ I’m **Kishore Barman**, a BCA student at **Inspiria Knowledge Campus** and a *
   <h3>🌱 <a href="https://github.com/Inspiria-InSeed/INGuide-Wellness-App">INGuide Wellness App</a></h3>
   <p>A student wellness app with mood tracking, journaling, guided activities, reminders, and AI-supported guidance.</p>
   <p>
-    <a href="https://wellness-client-pcah.onrender.com/"><img src="https://img.shields.io/badge/Live_Site-Open-65A30D?style=for-the-badge&logo=render&logoColor=white" alt="Open INGuide Wellness App" /></a>
-    <a href="https://github.com/Inspiria-InSeed/INGuide-Wellness-App"><img src="https://img.shields.io/badge/Source_Code-GitHub-052E2B?style=for-the-badge&logo=github&logoColor=white" alt="INGuide Wellness App source code" /></a>
+    <a href="https://wellness-client-pcah.onrender.com/"><img src="https://img.shields.io/badge/LIVE%20SITE-VISIT-65A30D?style=for-the-badge&labelColor=4B5563&logo=googlechrome&logoColor=white" alt="Open INGuide Wellness App live site" /></a>
+    <a href="https://github.com/Inspiria-InSeed/INGuide-Wellness-App"><img src="https://img.shields.io/badge/SOURCE%20CODE-GITHUB-052E2B?style=for-the-badge&labelColor=4B5563&logo=github&logoColor=white" alt="INGuide Wellness App source code" /></a>
   </p>
   <p>
     <img src="https://img.shields.io/badge/Node.js-15803D?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
@@ -141,5 +141,6 @@ I’m **Kishore Barman**, a BCA student at **Inspiria Knowledge Campus** and a *
 </p>
 
 <p align="center"><i>Thanks for stopping by. Keep building with purpose.</i></p>
+
 
 
